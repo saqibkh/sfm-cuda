@@ -11,6 +11,8 @@ name: GPU Simulator
 # not record launches of the ORB, SIFT, matching, RANSAC and BA kernels.
 
 on:
+  push:
+    branches: [ verify-gpu-sim ]
   workflow_dispatch:
   pull_request:
     branches: [ main ]
